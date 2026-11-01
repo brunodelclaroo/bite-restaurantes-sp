@@ -1,4 +1,4 @@
-# Restaurantes de São Paulo — atualizado em 2026-10-22
+# Restaurantes de São Paulo — atualizado em 2026-11-01
 
 Fonte: Overture Maps Foundation (dados abertos).
 
@@ -49,11 +49,11 @@ Fonte: Overture Maps Foundation (dados abertos).
 | Carrão | 318 |
 | Jardim Ângela | 316 |
 | Pirituba | 306 |
-| Cidade Líder | 303 |
 | São Mateus | 303 |
+| Cidade Líder | 303 |
 | Água Rasa | 298 |
-| Vila Sônia | 296 |
 | Vila Leopoldina | 296 |
+| Vila Sônia | 296 |
 | Vila Medeiros | 291 |
 | Bom Retiro | 290 |
 | Sapopemba | 283 |
@@ -109,33 +109,33 @@ Fonte: Overture Maps Foundation (dados abertos).
 | Parque Santa Madalena | 31 |
 | Parque Taipas | 19 |
 | Vila São Paulo | 14 |
-| Parque Mandaqui | 11 |
 | Vila Nova Jaguaré | 11 |
+| Parque Mandaqui | 11 |
 | Chácara Monte Alegre | 10 |
 | Jardim Santo Antoninho | 9 |
-| SÃO REMO | 8 |
 | RECANTO DOS HUMILDES I | 8 |
+| SÃO REMO | 8 |
 | JARDIM WALQUÍRIA I | 6 |
 | RECANTO DO PARAÍSO | 6 |
 | Alto do Rivieira | 5 |
-| JARDIM NORONHA I, II E III | 5 |
-| Jardim Keralux | 5 |
 | JARDIM NOVA PANTANAL | 5 |
 | Jardim Pantanal | 5 |
 | GUAICURI I | 5 |
 | JARDIM ICARAI I  (UNIFICAÇÃO DO ICARAÍ I - ICARAÍ II E III) | 5 |
+| JARDIM NORONHA I, II E III | 5 |
+| Jardim Keralux | 5 |
 | JARDIM JAQUELINE | 4 |
 | PARQUE DOROTEIA I E II | 4 |
 | Cohab Taipas 1 | 4 |
 | Jardim São Roberto | 4 |
-| JARDIM COLOMBO | 4 |
-| VILA NILO | 4 |
-| PARANAPANEMA IV | 4 |
+| Jardim São Norberto | 4 |
+| CAIXA D'AGUA | 4 |
 | JARDIM CELESTE | 4 |
 | JARDIM OLINDA | 4 |
 | JAU | 4 |
-| Jardim São Norberto | 4 |
-| CAIXA D'AGUA | 4 |
+| JARDIM COLOMBO | 4 |
+| VILA NILO | 4 |
+| PARANAPANEMA IV | 4 |
 | Largo do Cafè | 3 |
 | JARDIM PANORAMA | 3 |
 | JARDIM FIM DE SEMANA | 3 |
@@ -145,18 +145,6 @@ Fonte: Overture Maps Foundation (dados abertos).
 | MARIA SANTANA | 3 |
 | PARQUE PLANALTO I | 3 |
 | SANTA TEREZINHA / FEPASA / APIARIS | 3 |
-| JARDIM JANGADEIRO | 3 |
-| Vila Jardim Planalto | 3 |
-| JARDIM BANDEIRANTES | 3 |
-| PARQUE NOVO SANTO AMARO VII | 3 |
-| JARDIM ARNALDO | 3 |
-| PARANAPANEMA V | 3 |
-| JARDIM POUSO ALEGRE | 3 |
-| XAMBORES I E II (FASE 1) | 3 |
-| Vila Independência | 3 |
-| NICARÁGUA | 3 |
-| PARAISÓPOLIS QUADRA 46 | 3 |
-| PARQUE SANTO ANTÔNIO VI | 3 |
 | JARDIM FUJIHARA I, III E JARDIM NAKAMURA II | 3 |
 | EROTIDES DE CAMPOS | 3 |
 | RECANTO DOS HUMILDES | 3 |
@@ -168,6 +156,18 @@ Fonte: Overture Maps Foundation (dados abertos).
 | VERGUEIRINHO/NOVA DIVINÉIA | 3 |
 | VILA LIVIERO | 3 |
 | Vila Pantanal 2 | 3 |
+| JARDIM POUSO ALEGRE | 3 |
+| XAMBORES I E II (FASE 1) | 3 |
+| Vila Independência | 3 |
+| NICARÁGUA | 3 |
+| PARAISÓPOLIS QUADRA 46 | 3 |
+| PARQUE SANTO ANTÔNIO VI | 3 |
+| JARDIM JANGADEIRO | 3 |
+| Vila Jardim Planalto | 3 |
+| JARDIM BANDEIRANTES | 3 |
+| PARQUE NOVO SANTO AMARO VII | 3 |
+| JARDIM ARNALDO | 3 |
+| PARANAPANEMA V | 3 |
 | NOSSA SENHORA APARECIDA – SP URBANISMO | 2 |
 | FUTURO MELHOR | 2 |
 | JARDIM DIONÍSIO I, III E VILA SANTA LÚCIA | 2 |
@@ -178,19 +178,14 @@ Fonte: Overture Maps Foundation (dados abertos).
 | COCAIA I | 2 |
 | VILA INGLESA DE BAIXO | 2 |
 | JARDIM ITAPURA I | 2 |
-| OLÍMPIO RODRIGUES DE ARAÚJO | 2 |
-| FAIÇAL MURAD | 2 |
-| PARATINIM | 2 |
-| LEVANTA SAIA | 2 |
-| Valquiria | 2 |
-| VILA ZILDA | 2 |
-| GUAICURI II / PEDRA SOBRE PEDRA | 2 |
-| NOSSA SENHORA APARECIDA / SANTA INÊS – ESPAÇO LIVRE | 2 |
-| Jardim Romano | 2 |
-| LIDIANE | 2 |
-| COLONIAL | 2 |
-| SAPÉ | 2 |
-| TEOTÔNIO VILELA ARTIGAS | 2 |
+| INAJAR DE SOUZA I | 2 |
+| CIDADE A E CARVALHO | 2 |
+| VINTE | 2 |
+| FABIO LUZ | 2 |
+| HENRIQUE MINDLIN | 2 |
+| PEINHA | 2 |
+| SINHÁ | 2 |
+| PARANAPANEMA III | 2 |
 | LOURDES | 2 |
 | CHÁCARA SANTA MARIA | 2 |
 | JARDIM IBIRAPUERA | 2 |
@@ -208,14 +203,19 @@ Fonte: Overture Maps Foundation (dados abertos).
 | Marsilac | 2 |
 | MENDES GAIA | 2 |
 | JARDIM SÃO BENTO VELHO | 2 |
-| INAJAR DE SOUZA I | 2 |
-| CIDADE A E CARVALHO | 2 |
-| VINTE | 2 |
-| FABIO LUZ | 2 |
-| HENRIQUE MINDLIN | 2 |
-| PEINHA | 2 |
-| SINHÁ | 2 |
-| PARANAPANEMA III | 2 |
+| OLÍMPIO RODRIGUES DE ARAÚJO | 2 |
+| FAIÇAL MURAD | 2 |
+| PARATINIM | 2 |
+| LEVANTA SAIA | 2 |
+| Valquiria | 2 |
+| VILA ZILDA | 2 |
+| GUAICURI II / PEDRA SOBRE PEDRA | 2 |
+| NOSSA SENHORA APARECIDA / SANTA INÊS – ESPAÇO LIVRE | 2 |
+| Jardim Romano | 2 |
+| LIDIANE | 2 |
+| COLONIAL | 2 |
+| SAPÉ | 2 |
+| TEOTÔNIO VILELA ARTIGAS | 2 |
 | TULIO TEODORO DE CAMPOS | 1 |
 | Vila Pantanal | 1 |
 | JARDIM MARTINI | 1 |
@@ -270,6 +270,104 @@ Fonte: Overture Maps Foundation (dados abertos).
 | MANDRÁGORAS | 1 |
 | GRUTA DAS PRINCESAS | 1 |
 | CANTO DA NOITE / MAR DESCONHECIDO | 1 |
+| FAVELA DAS MODULAÇÕES | 1 |
+| JARDIM MAIA I | 1 |
+| FUJIHARA II | 1 |
+| CURUENA | 1 |
+| SEVILHA | 1 |
+| NÚCLEO B - SÃO FRANCISCO GLOBAL | 1 |
+| CHÁCARA SANTANA I, II E III | 1 |
+| JARDIM VERA CRUZ | 1 |
+| JARDIM ARACATI I | 1 |
+| Vila Joaquim Meira | 1 |
+| Vila Liviero | 1 |
+| GLEBA | 1 |
+| HAIDÉE | 1 |
+| TIRSO MARTINS | 1 |
+| JARDIM IDEAL II | 1 |
+| ITAPIOCABA | 1 |
+| PARQUE PLANALTO II | 1 |
+| CLARA NUNES | 1 |
+| TEREZA | 1 |
+| Vila Alto da Alegria | 1 |
+| INDIO PERI | 1 |
+| LAGO DO JUNCA | 1 |
+| BANDOLIM | 1 |
+| VILA SÃO JOÃO | 1 |
+| BERNARDO FONSECA LOBO | 1 |
+| SABESP - GUAPIRA II | 1 |
+| JARDIM SYDNEY II | 1 |
+| PANGAUA | 1 |
+| JARDIM CALÚ | 1 |
+| JACUPEVAL | 1 |
+| EDMUNDO DE PAULA COELHO | 1 |
+| JARDIM PANAMERICANO | 1 |
+| JARDIM JARAGUÁ II | 1 |
+| MANUEL HOMEM DE ANDRADE I | 1 |
+| OCUPAÇÃO BOA ESPERANÇA | 1 |
+| JARDIM MONTE ALEGRE II | 1 |
+| PARQUE SÃO JOSÉ I E II | 1 |
+| Vila Piratininga | 1 |
+| VILA GUARACIABA | 1 |
+| VERONIA II | 1 |
+| ENGENHEIRO ALBERTO ZAGOTTIS | 1 |
+| Vila Roland Berigan | 1 |
+| SANTA RITA II | 1 |
+| ARCHELAOS DE PRIENE | 1 |
+| UNIVERSAL | 1 |
+| RESISTENTE | 1 |
+| JARDIM NAZARETH | 1 |
+| MARIA ANGELA | 1 |
+| VITÓRIO CAPELLARO | 1 |
+| PARQUE AMÉLIA / SANTA MARGARIDA | 1 |
+| JARDIM GISMAR | 1 |
+| JARDIM ÂNGELA I | 1 |
+| SAFIRA | 1 |
+| FULFARO | 1 |
+| FRANCISCO ALVARES | 1 |
+| CANTO DA SAUDADE | 1 |
+| ORQUIDEAS / PARQUE PRIMAVERA | 1 |
+| VILA PRUDENTE | 1 |
+| PARAGUAI | 1 |
+| JOÃO DA CRUZ E SOUSA | 1 |
+| QUADRA DE FUTEBOL | 1 |
+| CIDADE BAIXA | 1 |
+| Jardim Leonilda | 1 |
+| REAL PARQUE | 1 |
+| NÚCLEO 1 - A - SÃO FRANCISCO GLOBAL | 1 |
+| HENRIQUE GRANADO | 1 |
+| CHÁCARA DO CONDE II | 1 |
+| JARDIM SÃO GONÇALO | 1 |
+| PARQUE SÃO JOSÉ VI | 1 |
+| JOÃO PAULO I | 1 |
+| OCUPAÇÃO IQ 2014 | 1 |
+| JARDIM GOUVEIA | 1 |
+| MARIA LUIZA AMERICANO | 1 |
+| PINEDO | 1 |
+| JOÃO GASPAR I | 1 |
+| PARQUE EUROPA III | 1 |
+| MARCELO BERNARDINI | 1 |
+| FAVELA DO GELO | 1 |
+| ALBACORA | 1 |
+| RUA DO MESTRE | 1 |
+| JARDIM PERI | 1 |
+| LETICIA CINI | 1 |
+| JARDIM DO LAGO I | 1 |
+| JARDIM PAULO VI | 1 |
+| JARDIM ANTONIETA II | 1 |
+| NOVA TIETE | 1 |
+| CIDADE NOVA | 1 |
+| Jardim Helga | 1 |
+| GANGES | 1 |
+| PARANAPANEMA I | 1 |
+| JARDIM SOLANGE | 1 |
+| CHAZINHO | 1 |
+| RENATO LOCCHI | 1 |
+| VILA CONSTÂNCIA | 1 |
+| LETÍCIA | 1 |
+| Parque Santa Rita | 1 |
+| PARQUE FERNANDA I | 1 |
+| SETE DE SETEMBRO II | 1 |
 | LIBERALINA | 1 |
 | LUAR DO SERTÃO I E II | 1 |
 | VILA DAS PRATAS | 1 |
@@ -327,101 +425,3 @@ Fonte: Overture Maps Foundation (dados abertos).
 | TIJUCO PRETO II | 1 |
 | Vila Margarida | 1 |
 | INGAI | 1 |
-| JARDIM ÂNGELA I | 1 |
-| SAFIRA | 1 |
-| FULFARO | 1 |
-| FRANCISCO ALVARES | 1 |
-| CANTO DA SAUDADE | 1 |
-| ORQUIDEAS / PARQUE PRIMAVERA | 1 |
-| VILA PRUDENTE | 1 |
-| PARAGUAI | 1 |
-| JOÃO DA CRUZ E SOUSA | 1 |
-| QUADRA DE FUTEBOL | 1 |
-| CIDADE BAIXA | 1 |
-| Jardim Leonilda | 1 |
-| REAL PARQUE | 1 |
-| NÚCLEO 1 - A - SÃO FRANCISCO GLOBAL | 1 |
-| HENRIQUE GRANADO | 1 |
-| CHÁCARA DO CONDE II | 1 |
-| JARDIM SÃO GONÇALO | 1 |
-| PARQUE SÃO JOSÉ VI | 1 |
-| JOÃO PAULO I | 1 |
-| OCUPAÇÃO IQ 2014 | 1 |
-| JARDIM GOUVEIA | 1 |
-| MARIA LUIZA AMERICANO | 1 |
-| PINEDO | 1 |
-| JOÃO GASPAR I | 1 |
-| PARQUE EUROPA III | 1 |
-| MARCELO BERNARDINI | 1 |
-| FAVELA DO GELO | 1 |
-| ALBACORA | 1 |
-| RUA DO MESTRE | 1 |
-| JARDIM PERI | 1 |
-| LETICIA CINI | 1 |
-| JARDIM DO LAGO I | 1 |
-| JARDIM PAULO VI | 1 |
-| JARDIM ANTONIETA II | 1 |
-| NOVA TIETE | 1 |
-| CIDADE NOVA | 1 |
-| Jardim Helga | 1 |
-| GANGES | 1 |
-| PARANAPANEMA I | 1 |
-| JARDIM SOLANGE | 1 |
-| CHAZINHO | 1 |
-| RENATO LOCCHI | 1 |
-| VILA CONSTÂNCIA | 1 |
-| LETÍCIA | 1 |
-| Parque Santa Rita | 1 |
-| PARQUE FERNANDA I | 1 |
-| SETE DE SETEMBRO II | 1 |
-| FAVELA DAS MODULAÇÕES | 1 |
-| JARDIM MAIA I | 1 |
-| FUJIHARA II | 1 |
-| CURUENA | 1 |
-| SEVILHA | 1 |
-| NÚCLEO B - SÃO FRANCISCO GLOBAL | 1 |
-| CHÁCARA SANTANA I, II E III | 1 |
-| JARDIM VERA CRUZ | 1 |
-| JARDIM ARACATI I | 1 |
-| Vila Joaquim Meira | 1 |
-| Vila Liviero | 1 |
-| GLEBA | 1 |
-| HAIDÉE | 1 |
-| TIRSO MARTINS | 1 |
-| JARDIM IDEAL II | 1 |
-| ITAPIOCABA | 1 |
-| PARQUE PLANALTO II | 1 |
-| CLARA NUNES | 1 |
-| TEREZA | 1 |
-| Vila Alto da Alegria | 1 |
-| INDIO PERI | 1 |
-| LAGO DO JUNCA | 1 |
-| BANDOLIM | 1 |
-| VILA SÃO JOÃO | 1 |
-| BERNARDO FONSECA LOBO | 1 |
-| SABESP - GUAPIRA II | 1 |
-| JARDIM SYDNEY II | 1 |
-| PANGAUA | 1 |
-| JARDIM CALÚ | 1 |
-| JACUPEVAL | 1 |
-| EDMUNDO DE PAULA COELHO | 1 |
-| JARDIM PANAMERICANO | 1 |
-| JARDIM JARAGUÁ II | 1 |
-| MANUEL HOMEM DE ANDRADE I | 1 |
-| OCUPAÇÃO BOA ESPERANÇA | 1 |
-| JARDIM MONTE ALEGRE II | 1 |
-| PARQUE SÃO JOSÉ I E II | 1 |
-| Vila Piratininga | 1 |
-| VILA GUARACIABA | 1 |
-| VERONIA II | 1 |
-| ENGENHEIRO ALBERTO ZAGOTTIS | 1 |
-| Vila Roland Berigan | 1 |
-| SANTA RITA II | 1 |
-| ARCHELAOS DE PRIENE | 1 |
-| UNIVERSAL | 1 |
-| RESISTENTE | 1 |
-| JARDIM NAZARETH | 1 |
-| MARIA ANGELA | 1 |
-| VITÓRIO CAPELLARO | 1 |
-| PARQUE AMÉLIA / SANTA MARGARIDA | 1 |
-| JARDIM GISMAR | 1 |
